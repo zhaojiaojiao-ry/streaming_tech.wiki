@@ -31,3 +31,4 @@ https://blog.csdn.net/dog250/article/details/79673952
 
 # bolt生命周期
 https://blog.csdn.net/sanamaz/article/details/51153987
+每个spout线程或bolt线程都拥有一个独占的spout或bolt实例。
